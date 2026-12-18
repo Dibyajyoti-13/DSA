@@ -106,6 +106,7 @@ Collection of LeetCode & GeeksForGeeks questions to ace the coding interview! - 
 | [0838-push-dominoes](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Medium/0838-push-dominoes/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0925-long-pressed-name](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Easy/0925-long-pressed-name/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -134,6 +135,7 @@ Collection of LeetCode & GeeksForGeeks questions to ace the coding interview! - 
 | [0881-boats-to-save-people](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Medium/0881-boats-to-save-people/) | Medium |
 | [0925-long-pressed-name](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Easy/0925-long-pressed-name/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/Dibyajyoti-13/DSA/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
