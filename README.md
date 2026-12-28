@@ -6,7 +6,7 @@
 ![Solved](https://img.shields.io/badge/Solved-200%2B-brightgreen)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[LeetCode](https://leetcode.com/u/your-username/) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/your-username/) · [GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-username)
+[LeetCode](https://leetcode.com/u/Dibyajyoti_13/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/dibyajyotisarkar05) · [GitHub](https://github.com/Dibyajyoti-13) · [LinkedIn](https://www.linkedin.com/in/dibyajyoti13/)
 
 ---
 
@@ -56,6 +56,6 @@ Synced with LeetHub and GfG-To-GitHub. Mostly C++, with some Java and Python.
 
 ---
 
-**Always sharpening. Next problem.** 🚀
+**Currently Grinding.** 🚀
 
 <!-- AUTO-GENERATED TABLES: KEEP THIS MARKER FOR FUTURE SYNC / INDEX GENERATION -->
