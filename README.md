@@ -43,15 +43,6 @@ I start with something correct, then make it fast. I know what each speedup cost
 | All possibilities | Backtracking |
 | Repeated subproblems | Dynamic Programming |
 
-## 📂 Explore
-
-```text
-DSA/
-├── Easy/  Medium/  Hard/   # Synced solutions
-├── highlights/             # The best ones, explained
-└── notes/                  # Patterns and gotchas
-```
-
 Synced with LeetHub and GfG-To-GitHub. Mostly C++, with some Java and Python.
 
 ---
